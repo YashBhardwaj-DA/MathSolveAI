@@ -1,0 +1,8 @@
+flask
+anthropic
+google-genai
+openai
+PyMuPDF
+python-docx
+pytesseract
+Pillow
